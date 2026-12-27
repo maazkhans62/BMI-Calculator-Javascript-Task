@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator Tasks</title>
+</head>
+<body>
+
+  <h1>Calculator</h1>
+
+  <h2>1. Age to Days Converter</h2>
+  <label>Enter Age (years):</label>
+  <input type="number" id="age" min="0">
+  <button onclick="ageToDays()">Convert</button>
+  <p id="ageResult"></p>
+
+  <h2>2. Hours to Seconds Converter</h2>
+  <label>Enter Hours:</label>
+  <input type="number" id="hours" min="0">
+  <button onclick="hoursToSeconds()">Convert</button>
+  <p id="hoursResult"></p>
+
+  <h2>3. Find Next Number</h2>
+  <p>Array: [5, 10, 15, 20, 25]</p>
+  <label>Enter number from array:</label>
+  <input type="number" id="arrayNum">
+  <button onclick="nextInArray()">Find Next</button>
+  <p id="arrayResult"></p>
+
+  <label>Enter single value (integer or float):</label>
+  <input type="number" id="singleNum" step="any">
+  <button onclick="nextNumber()">Find Next</button>
+  <p id="singleResult"></p>
+
+  <h2>4. Capitalize Name</h2>
+  <label>Enter name (lowercase only):</label>
+  <input type="text" id="name">
+  <button onclick="capitalizeName()">Capitalize</button>
+  <p id="nameResult"></p>
+
+  <h2>5. BMI Calculator</h2>
+  <label>Weight (kg):</label>
+  <input type="number" id="weight" min="0">
+  <br><br>
+  <label>Height (cm):</label>
+  <input type="number" id="height" min="0">
+  <button onclick="calculateBMI()">Calculate BMI</button>
+  <p id="bmiResult"></p>
+
+  <h2>6. Random Array First and Last</h2>
+  <button onclick="randomArray()">Generate Array</button>
+  <p id="randomResult"></p>
+
+  <h2>7. Addition of Two Text Boxes</h2>
+  <label>Enter First Number:</label>
+  <input type="number" id="firstNumber">
+  <br><br>
+  <label>Enter Second Number:</label>
+  <input type="number" id="secondNumber">
+  <br><br>
+  <label>Result:</label>
+  <input type="text" id="result" readonly>
+
+  <script src="script.js"></script>
+</body>
+</html>
